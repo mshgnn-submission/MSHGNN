@@ -1,6 +1,7 @@
 # MSHGNN
 
-Official code repository for the anonymous submission: **MSHGNN**.
+Official code repository for the paper : **MSHGNN: Metapath Selection for
+Heterogeneous Graph Neural Network**.
 
 This repository contains three experiment notebooks for the benchmark heterogeneous graph datasets **DBLP**, **IMDB**, and **ACM**.  
 Datasets are downloaded automatically when running the notebooks, and experiment results are saved as CSV files in the `results/` directory.
