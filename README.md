@@ -29,8 +29,3 @@ We recommend using **Conda** with **Python 3.11**.
 pip install -r requirements-mac.txt
 pip install torch_sparse torch_scatter -f https://data.pyg.org/whl/torch-2.1.2+cpu.html
 ```
-
-## Anonymous Submission
-
-This repository is released for peer-review purposes.
-All identifying information has been removed.
